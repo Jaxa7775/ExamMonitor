@@ -1,5 +1,7 @@
 # Imtihon nazorati dasturi — qo'llanma
 
+**English:** [README.en.md](README.en.md) · **Litsenziya:** [MIT](LICENSE)
+
 **Siz (o'qituvchi) kompyuteringiz = server.** Alohida server kerak emas.
 
 ## Fayllar
